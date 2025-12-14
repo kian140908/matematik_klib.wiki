@@ -52,4 +52,14 @@ from matematik_klib import Areal
 answer = Areal.firkant(2, 5)
 
 print(answer)
-```
+```  
+  - cirkel(radius)  
+"cirkel is used to find  the area of a cirkel from the radius it is not to precise but it will get the job done"  
+```ruby  
+from matematik_klib import Areal  
+  
+answer = Areal.cirkel(2)  
+  
+print(answer)  
+```  
+ 
