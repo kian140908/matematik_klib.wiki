@@ -39,4 +39,17 @@ from matematik_klib import nrod
 answer = nrod(25, 2)
 
 print(answer)
+```  
+  
+Class: Areal:  
+ - functions:  
+  - firkant(hojde_or_lengde_or_liste, bredde)  
+"firkant is used to find the area of a square by using height, width"  
+example:  
+```ruby
+from matematik_klib import Areal  
+  
+answer = Areal.firkant(2, 5)
+
+print(answer)
 ```
